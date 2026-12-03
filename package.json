@@ -1,7 +1,8 @@
 {
   "name": "arc-view",
   "author": "lnbot",
-  "version": "1.0.1",
+  "version": "1.1.0",
+  "manifestVersion": 2,
   "keywords": [
     "pebble",
     "watchface",
@@ -31,6 +32,22 @@
     "capabilities": [
       "configurable"
     ],
+    "companionApp": {
+      "android": {
+        "url": "https://github.com/lnbot/arc-view-companion",
+        "apps": [
+          {
+            "package": "com.overstuffed.arc_view_companion"
+          }
+        ]
+      }
+    },
+    "usesPermissions": [
+    {
+      "name": "Timeline",
+      "reason": "Timeline pin sync",
+      "required": false
+    }],
     "messageKeys": [
       "TestSetTime",
       "PosLeft",
